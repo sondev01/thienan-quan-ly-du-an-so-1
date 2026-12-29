@@ -1,0 +1,16 @@
+{
+  "name": "thienan-quan-ly-du-an-so-1",
+  "owner": {
+    "name": "Phòng Quản lý Dự án số 1"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Quản lý Dự án số 1: 1 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-quan-ly-du-an-so-1",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Quản lý Dự án số 1: 1 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
